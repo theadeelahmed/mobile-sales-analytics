@@ -18,10 +18,10 @@ The dashboard highlights four major business metrics:
 
 | KPI | Value |
 |---|---:|
-| Total Sales | 57M |
-| Total Quantity | 2K |
-| Total Transactions | 315 |
-| Average Sales | 38K |
+| Total Sales | 769M |
+| Total Quantity | 19K |
+| Total Transactions | 4k |
+| Average Sales | 48K |
 
 ## 🔍 Dashboard Features & Analysis
 
